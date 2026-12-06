@@ -1,5 +1,7 @@
 # UTIL Service Center — Internal Company Service Web App
 
+> 🌐 **Live Prototype (Vercel):** https://util-service-center.vercel.app — เข้าใช้งานได้ทันทีด้วยปุ่ม 1-Click Demo
+
 Prototype Web Application สำหรับใช้งาน **ภายในบริษัท ยูที เอ็นยิเนียริ่ง อินเตอร์เนชั่นแนล จำกัด (Utile Engineering International Co., Ltd.)** ออกแบบจากการศึกษา Business Process Flow, Customer Journey, มาตรฐานบริการ และ Theme สี/ฟอนต์จริงจาก [https://www.utile.co.th/](https://www.utile.co.th/)
 
 ## บทบาทผู้ใช้งานภายในบริษัท (Internal Roles)
